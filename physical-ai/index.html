@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Physical AI · NAVER LABS</title>
+<meta name="description" content="로봇의 시각·행동·상호작용을 학습하는 AI와 자율주행 플랫폼, 사람과의 인터랙션 기술을 융합해 일상 속에서 자연스럽게 공존하는 로봇을 구현합니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Physical AI · NAVER LABS">
+<meta property="og:description" content="로봇의 시각·행동·상호작용을 학습하는 AI와 자율주행 플랫폼, 사람과의 인터랙션 기술을 융합해 일상 속에서 자연스럽게 공존하는 로봇을 구현합니다.">
+<meta property="og:image" content="https://naverlabs.github.io/assets/img/og_physical.jpg">
+<link rel="preconnect" href="https://hangeul.pstatic.net" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
+<script>document.documentElement.classList.remove('no-js');setTimeout(function(){if(!window.QRS)document.documentElement.classList.add('no-js')},4000)</script>
+</head>
+<body data-page="physical">
+<header class="hd">
+  <div class="hd-in">
+    <span class="logo" role="img" aria-label="NAVER LABS"><svg viewBox="0 0 146 15" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M23.4699 9.41159L25.1465 4.72603L26.8231 9.41159H23.4699ZM22.4997 0L16.6172 14.9997H21.6171L22.3277 13.0146H27.9657L28.6759 14.9997H33.6758L27.7937 0H22.4997Z"/><path d="M54.4845 9.30135H61.3225V5.69865H54.4845V3.6763H61.3961V0H49.7051V14.9997H61.543V11.3233H54.4845V9.30135Z"/><path d="M39.6309 9.86335L36.1014 0.000686646H31.1016L36.9837 15.0003H42.2777L48.1602 0.000686646H43.1603L39.6309 9.86335Z"/><path d="M10.2202 8.02869L4.63218 0.000686646H0V15.0003H4.85266V6.97234L10.4407 15.0003H15.0733V0.000686646H10.2202V8.02869Z"/><path d="M71.1003 6.98525H68.5267V3.82352H71.1003C71.9735 3.82352 72.6813 4.53136 72.6813 5.40421C72.6813 6.27741 71.9735 6.98525 71.1003 6.98525ZM74.367 9.85394L74.8216 9.66347C76.5652 8.934 77.4516 7.35505 77.4516 5.35154C77.4516 3.45652 76.7605 2.05514 75.3975 1.18543C74.1305 0.37677 72.4873 0 70.2264 0H63.8945V14.9997H68.6003V10.8084H70.2916L73.1592 14.9997H78.1591L74.367 9.85394Z"/><path d="M85.2109 14.9997H96.8298L98.4572 10.8482H90.0999V0H85.2109V14.9997Z"/><path d="M105.821 9.41159L107.498 4.72603L109.175 9.41159H105.821ZM104.851 0L98.9688 15H103.969L104.679 13.0146H110.317L111.028 15H116.027L110.145 0H104.851Z"/><path d="M125.886 11.174C125.677 11.3827 125.347 11.4761 124.908 11.4761H122.032V8.90957H124.911C124.934 8.90957 124.971 8.90958 124.993 8.90992C125.079 8.90888 125.138 8.90399 125.384 8.92318C125.98 9.00063 126.283 9.43705 126.267 10.1313C126.267 10.6277 126.116 10.9438 125.886 11.174ZM122.033 3.5242H124.701C125.113 3.5242 125.372 3.60653 125.544 3.77747C125.753 3.98644 125.866 4.2903 125.866 4.63846C125.866 5.22804 125.656 5.69307 125.229 5.83052C125.188 5.84378 125.02 5.86925 124.966 5.86611H122.032L122.033 3.5242ZM128.382 7.3226C128.382 7.3226 128.467 7.29539 128.656 7.20329C129.98 6.62628 130.561 5.68819 130.561 3.77154C130.561 2.59309 130.144 1.62709 129.401 0.967393C128.722 0.36456 127.674 0 126.281 0H117.426V15H126.816C128.123 15 129.197 14.7213 129.818 14.0999C130.504 13.4141 130.954 12.4715 130.954 10.993C130.954 8.49931 129.789 8.03254 128.838 7.53646C128.532 7.37703 128.382 7.3226 128.382 7.3226Z"/><path d="M142.675 7.00235C144.576 7.78101 145.429 9.10075 145.429 10.8684V11.2637C145.429 13.3272 143.547 15 141.484 15H132.716V10.9986L140.381 10.9965C140.63 10.9965 140.832 10.7948 140.832 10.5457C140.832 10.3521 140.764 10.2216 140.538 10.1229L135.065 7.90311C133.508 7.27062 132.475 5.82424 132.475 4.09424V3.73177C132.475 1.6707 134.005 0 136.067 0H145.331L143.762 4.00179L137.249 4.00214C137.037 4.00214 136.865 4.17483 136.865 4.38728C136.865 4.54218 136.954 4.67998 137.117 4.74801L142.675 7.00235Z"/></svg></span><span class="bar" aria-hidden="true"></span><span class="pn">Physical AI</span>
+  </div>
+  <button class="mbtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mpanel"><svg class="i-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2.5 7H17.5M2.5 13H17.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="i-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+</header>
+<nav id="mpanel" class="mpanel" aria-label="목차" hidden>
+  <a href="#ai-for-robotics" data-sec="ai-for-robotics">AI for Robotics</a>
+  <a href="#cloud-robotics" data-sec="cloud-robotics">Cloud Robotics</a>
+  <a href="#robot-hw-platforms" data-sec="robot-hw-platforms">Robot HW Platforms</a>
+  <a href="#human-robot-interaction" data-sec="human-robot-interaction">Human-Robot Interaction</a>
+  <a href="#platform-os" data-sec="platform-os">Platform &amp; OS</a>
+</nav>
+<main>
+  <div class="cw">
+    <div class="hero top rv d1">
+      <img src="../assets/img/hero_physical-1728.webp" srcset="../assets/img/hero_physical-960.webp 960w, ../assets/img/hero_physical-1728.webp 1728w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1079px) min(720px, calc(100vw - 64px)), 1064px" width="2400" height="1601" alt="" fetchpriority="high" decoding="async">
+      <h1>Physical AI</h1>
+      <p class="lead rv d2">로봇의 시각⁠·<wbr>행동⁠·<wbr>상호작용을 학습하는 AI와 자율주행 플랫폼,<br>사람과의 인터랙션 기술을 융합해 일상 속에서 자연스럽게 공존하는 로봇을 구현합니다.</p>
+    </div>
+  </div>
+  <div class="cw wrap">
+    <nav class="side" aria-label="목차">
+      <a href="#ai-for-robotics" data-sec="ai-for-robotics">AI for Robotics</a>
+      <a href="#cloud-robotics" data-sec="cloud-robotics">Cloud Robotics</a>
+      <a href="#robot-hw-platforms" data-sec="robot-hw-platforms">Robot HW Platforms</a>
+      <a href="#human-robot-interaction" data-sec="human-robot-interaction"><span class="nw">Human-Robot</span> Interaction</a>
+      <a href="#platform-os" data-sec="platform-os">Platform &amp; OS</a>
+    </nav>
+    <div class="body">
+      <section class="sec" id="ai-for-robotics" aria-labelledby="h-ai-for-robotics">
+        <div class="sh rv"><h2 id="h-ai-for-robotics">AI for Robotics</h2><p>로봇이 보고, 움직이고, 소통하는 능력을 AI로 학습시키며, 여러 로봇이 지능을 공유할 수 있도록 확장합니다.</p></div>
+        <div class="g sub rv"><h3><i class="dot" aria-hidden="true"></i><span>DUSt3R</span></h3><p>복잡한 현실 공간을 손쉽게 3D로 복원하는 AI 기술입니다. 로봇은 더스터를 통해 처음 보는 공간도 빠르게 파악하고, 효율적으로 이동하며 작업을 수행할 수 있습니다.</p></div>
+        <figure class="fig rv"><img src="../assets/img/ph_01-1728.webp" srcset="../assets/img/ph_01-960.webp 960w, ../assets/img/ph_01-1728.webp 1728w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1079px) min(720px, calc(100vw - 64px)), 864px" width="4889" height="2879" alt="2D 이미지를 입력받아 DUSt3R가 3D 공간을 출력하는 과정" loading="lazy" decoding="async"></figure>
+        <div class="g sub rv"><h3><i class="dot" aria-hidden="true"></i><span>DIVINE</span></h3><p>공간 이해, 사람 인식 등 로봇에 필요한 여러 AI 기능을 하나로 통합한 유니버설 AI 인코더입니다. 연산과 메모리 부담을 줄여 로봇이 더 가볍고 효율적으로 작동하도록 돕습니다.</p></div>
+        <figure class="fig rv"><img src="../assets/img/ph_02-1728.webp" srcset="../assets/img/ph_02-960.webp 960w, ../assets/img/ph_02-1728.webp 1728w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1079px) min(720px, calc(100vw - 64px)), 864px" width="4889" height="2879" alt="하나의 이미지로 깊이 추정, 3D 장면 재구성 등 여러 작업을 수행하는 DIVINE" loading="lazy" decoding="async"></figure>
+      </section>
+      <section class="sec" id="cloud-robotics" aria-labelledby="h-cloud-robotics">
+        <div class="sh rv"><h2 id="h-cloud-robotics">Cloud Robotics</h2><p>클라우드 기반 자율주행 로봇 플랫폼을 자체 개발해 다양한 환경에서 검증하고, 실제 서비스에 적용⁠·<wbr>고도화합니다. 클라우드가 로봇의 두뇌 역할을 맡아 여러 로봇을 동시에 효율적이고 정밀하게 제어하며, 네이버 1784와 도쿄 미드타운 야에스 등 다양한 환경에서 검증하고 실제 서비스에 적용하고 있습니다.</p></div>
+      </section>
+      <section class="sec" id="robot-hw-platforms" aria-labelledby="h-robot-hw-platforms">
+        <div class="sh rv"><h2 id="h-robot-hw-platforms">Robot HW Platforms</h2><p>다양한 로봇 하드웨어 플랫폼을 직접 개발해 새로운 기술을 검증하고 고도화합니다.</p></div>
+        <figure class="fig rv has-split"><img src="../assets/img/ph_03-1728.webp" srcset="../assets/img/ph_03-960.webp 960w, ../assets/img/ph_03-1728.webp 1728w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1079px) min(720px, calc(100vw - 64px)), 864px" width="2000" height="680" alt="AROUND-B, AROUND-G, AROUND-C, Rookie, Rookie 2, Nuri 로봇 라인업" loading="lazy" decoding="async"><span class="split" style="gap:7px" role="img" aria-label="AROUND-B, AROUND-G, AROUND-C, Rookie, Rookie 2, Nuri 로봇 라인업"><span class="part" style="aspect-ratio:990/680"><img src="../assets/img/ph_03-1728.webp" alt="" loading="lazy" decoding="async" style="width:202.0202%;margin-left:0.0000%"></span><span class="part" style="aspect-ratio:990/680"><img src="../assets/img/ph_03-1728.webp" alt="" loading="lazy" decoding="async" style="width:202.0202%;margin-left:-102.0202%"></span></span></figure>
+        <div class="card rv"><div class="crow"><h3>AROUND 시리즈</h3><div class="cd"><p>클라우드의 정밀 지도와 강화학습을 바탕으로 고가의 센서 없이도 실내를 주행하는 자율주행 로봇 시리즈입니다. 도서 운반⁠·<wbr>길 안내⁠·<wbr>카페 서비스⁠·<wbr>배송 등 다양한 서비스로 확장되었습니다.</p></div></div><div class="crow"><h3>Rookie</h3><div class="cd"><p>클라우드 멀티 로봇 플랫폼 ARC와 건물 인프라를 연동하는 실내 자율주행 서비스 로봇입니다. 사람과 자연스럽게 공존하며 택배⁠·<wbr>음료⁠·<wbr>도시락 등 다양한 서비스를 제공합니다.</p></div></div><div class="crow"><h3>Rookie 2</h3><div class="cd"><p>네이버 1784의 운영 경험과 데이터를 바탕으로 개발한 차세대 실내 자율주행 서비스 로봇입니다. 안정성⁠·<wbr>지능⁠·<wbr>확장성을 높여 다양한 외부 빌딩 환경에 대응합니다.</p></div></div><div class="crow"><h3>Nuri</h3><div class="cd"><p>공간 데이터와 AI를 바탕으로 도심 곳곳을 이동하는 실외 자율주행 서비스 로봇입니다. 온라인 서비스를 일상의 공간으로 연결합니다.</p></div></div></div>
+        <div class="col rv"><div class="row"><div class="tile" style="--ar:0.8694"><img src="../assets/img/ph_04_L-939.webp" srcset="../assets/img/ph_04_L-939.webp 939w" sizes="(max-width: 767px) 50vw, 432px" width="939" height="1080" alt="양팔 로봇 AMBIDEX" loading="lazy" decoding="async"></div><div class="tile" style="--ar:0.8694"><img src="../assets/img/ph_04_R-939.webp" srcset="../assets/img/ph_04_R-939.webp 939w" sizes="(max-width: 767px) 50vw, 432px" width="939" height="1080" alt="4족 보행 로봇 MIT Mini-Cheetah" loading="lazy" decoding="async"></div></div></div>
+        <div class="card rv"><div class="crow"><h3>AMBIDEX</h3><div class="cd"><p>독창적인 와이어 구조를 갖춘 양팔 로봇 연구 플랫폼입니다. 정밀한 힘 제어와 사람과의 안전한 상호작용을 구현합니다.</p></div></div><div class="crow"><h3>MIT <span class="nw">Mini-Cheetah</span></h3><div class="cd"><p>MIT와의 산학협력으로 개발한 4족 보행 로봇 연구 플랫폼입니다. 힘 제어를 기반으로 걷기⁠·<wbr>달리기⁠·<wbr>점프 등 역동적인 움직임을 구현합니다.</p></div></div></div>
+      </section>
+      <section class="sec" id="human-robot-interaction" aria-labelledby="h-human-robot-interaction">
+        <div class="sh rv"><h2 id="h-human-robot-interaction"><span class="nw">Human-Robot</span> Interaction</h2><p>최적의 외형 디자인, 사회적 규범을 지키는 주행 방식, 표정과 빛을 통한 직관적인 소통 등 사용자 경험을 높이기 위한 <span class="nw">HRI(Human-Robot</span> Interaction) 기술을 연구합니다.</p></div>
+        <figure class="fig rv"><img src="../assets/img/ph_05-1728.webp" srcset="../assets/img/ph_05-960.webp 960w, ../assets/img/ph_05-1728.webp 1728w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1079px) min(720px, calc(100vw - 64px)), 864px" width="2000" height="2000" alt="사람 곁을 주행하는 네이버 서비스 로봇" loading="lazy" decoding="async"></figure>
+      </section>
+      <section class="sec" id="platform-os" aria-labelledby="h-platform-os">
+        <div class="sh rv"><h2 id="h-platform-os">Platform &amp; OS</h2><p>대규모 로봇 서비스를 위한 플랫폼, 운영 시스템, 전용 OS를 개발합니다. 멀티 로봇 플랫폼 ARC를 통해 로봇이 단일 기계에 머무르지 않고, 서로 연결된 환경 속에서 하나의 시스템처럼 움직일 수 있게 합니다.</p></div>
+        <figure class="fig rv"><img src="../assets/img/ph_06-1080.webp" srcset="../assets/img/ph_06-960.webp 960w, ../assets/img/ph_06-1080.webp 1080w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1079px) min(720px, calc(100vw - 64px)), 864px" width="1080" height="1080" alt="클라우드 ARC에 연결된 여러 대의 로봇" loading="lazy" decoding="async"></figure>
+        <div class="card rv"><div class="crow"><h3>ARC eye</h3><div class="cd"><p>모든 로봇의 눈 역할을 하는 시스템입니다. 디지털 트윈 데이터와 측위 AI 기술로 로봇의 현재 위치를 정확하게 추정해 실시간으로 전달하며, AR⁠·<wbr>스마트빌딩⁠·<wbr>스마트시티 등으로도 활용됩니다.</p></div></div><div class="crow"><h3>ARC brain</h3><div class="cd"><p>모든 로봇의 두뇌 역할을 하는 시스템입니다. 서로 다른 기종의 로봇을 제어⁠·<wbr>관리⁠·<wbr>모니터링하고, 엘리베이터 등 공간 인프라와 실시간으로 연동해 1784의 로봇들이 안정적으로 서비스를 수행하도록 합니다.</p></div></div><div class="crow"><h3>ARC mind</h3><div class="cd"><p>웹 플랫폼 기반의 로봇 전용 OS입니다. 하드웨어 제어용 웹 API 등을 제공해, 웹 개발자도 로봇 서비스를 손쉽게 개발하고 배포할 수 있습니다.</p></div></div></div>
+      </section>
+      <section class="more rv" aria-labelledby="h-more">
+        <h2 id="h-more">더 알아보기</h2>
+        <a class="lcard" href="../spatial-ai/"><span class="up"><span class="nt">NAVER LABS MICROPAGE - <span class="nw">Spatial AI 편</span></span><span class="ar" aria-hidden="true">↗</span></span><span class="u">naverlabs.github.io/<wbr><span class="nw">spatial-ai</span></span></a>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="ft">
+  <div class="cw ft-in">
+    <div class="ft-l"><span class="logo" role="img" aria-label="NAVER LABS"><svg viewBox="0 0 146 15" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M23.4699 9.41159L25.1465 4.72603L26.8231 9.41159H23.4699ZM22.4997 0L16.6172 14.9997H21.6171L22.3277 13.0146H27.9657L28.6759 14.9997H33.6758L27.7937 0H22.4997Z"/><path d="M54.4845 9.30135H61.3225V5.69865H54.4845V3.6763H61.3961V0H49.7051V14.9997H61.543V11.3233H54.4845V9.30135Z"/><path d="M39.6309 9.86335L36.1014 0.000686646H31.1016L36.9837 15.0003H42.2777L48.1602 0.000686646H43.1603L39.6309 9.86335Z"/><path d="M10.2202 8.02869L4.63218 0.000686646H0V15.0003H4.85266V6.97234L10.4407 15.0003H15.0733V0.000686646H10.2202V8.02869Z"/><path d="M71.1003 6.98525H68.5267V3.82352H71.1003C71.9735 3.82352 72.6813 4.53136 72.6813 5.40421C72.6813 6.27741 71.9735 6.98525 71.1003 6.98525ZM74.367 9.85394L74.8216 9.66347C76.5652 8.934 77.4516 7.35505 77.4516 5.35154C77.4516 3.45652 76.7605 2.05514 75.3975 1.18543C74.1305 0.37677 72.4873 0 70.2264 0H63.8945V14.9997H68.6003V10.8084H70.2916L73.1592 14.9997H78.1591L74.367 9.85394Z"/><path d="M85.2109 14.9997H96.8298L98.4572 10.8482H90.0999V0H85.2109V14.9997Z"/><path d="M105.821 9.41159L107.498 4.72603L109.175 9.41159H105.821ZM104.851 0L98.9688 15H103.969L104.679 13.0146H110.317L111.028 15H116.027L110.145 0H104.851Z"/><path d="M125.886 11.174C125.677 11.3827 125.347 11.4761 124.908 11.4761H122.032V8.90957H124.911C124.934 8.90957 124.971 8.90958 124.993 8.90992C125.079 8.90888 125.138 8.90399 125.384 8.92318C125.98 9.00063 126.283 9.43705 126.267 10.1313C126.267 10.6277 126.116 10.9438 125.886 11.174ZM122.033 3.5242H124.701C125.113 3.5242 125.372 3.60653 125.544 3.77747C125.753 3.98644 125.866 4.2903 125.866 4.63846C125.866 5.22804 125.656 5.69307 125.229 5.83052C125.188 5.84378 125.02 5.86925 124.966 5.86611H122.032L122.033 3.5242ZM128.382 7.3226C128.382 7.3226 128.467 7.29539 128.656 7.20329C129.98 6.62628 130.561 5.68819 130.561 3.77154C130.561 2.59309 130.144 1.62709 129.401 0.967393C128.722 0.36456 127.674 0 126.281 0H117.426V15H126.816C128.123 15 129.197 14.7213 129.818 14.0999C130.504 13.4141 130.954 12.4715 130.954 10.993C130.954 8.49931 129.789 8.03254 128.838 7.53646C128.532 7.37703 128.382 7.3226 128.382 7.3226Z"/><path d="M142.675 7.00235C144.576 7.78101 145.429 9.10075 145.429 10.8684V11.2637C145.429 13.3272 143.547 15 141.484 15H132.716V10.9986L140.381 10.9965C140.63 10.9965 140.832 10.7948 140.832 10.5457C140.832 10.3521 140.764 10.2216 140.538 10.1229L135.065 7.90311C133.508 7.27062 132.475 5.82424 132.475 4.09424V3.73177C132.475 1.6707 134.005 0 136.067 0H145.331L143.762 4.00179L137.249 4.00214C137.037 4.00214 136.865 4.17483 136.865 4.38728C136.865 4.54218 136.954 4.67998 137.117 4.74801L142.675 7.00235Z"/></svg></span><span class="cr">© NAVER LABS Corp.</span></div>
+    <a class="ft-r" href="https://www.naverlabs.com" target="_blank" rel="noopener">네이버랩스 홈페이지 바로가기 ↗</a>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
