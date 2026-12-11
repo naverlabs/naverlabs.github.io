@@ -205,6 +205,13 @@ img { display: block; max-width: 100%; height: auto; }
 .first .type { background: var(--bg); }
 .first .type .cp { padding: 24px 28px 28px; }
 .first .type .tt { margin: 0; font-size: 20px; }
+.first .fd b { font-weight: 800; color: var(--tx); }
+.after, .check { display: flex; flex-direction: column; gap: 8px; padding: 18px 22px; background: var(--bg); border: 1px solid var(--line); border-radius: 16px; }
+.after .lb, .check .lb { font-size: 14px; line-height: 1.4; color: var(--accent); }
+.after p:not(.lb) { font-size: 15px; line-height: 1.6; color: var(--tx); }
+.check ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.check li { position: relative; padding-left: 26px; font-size: 15px; line-height: 1.6; color: var(--tx); }
+.check li::before { content: ''; position: absolute; left: 0; top: .3em; width: 14px; height: 14px; border: 1.5px solid var(--sub); border-radius: 4px; }
 
 /* 태블릿 768~1079: 좌측 메뉴 대신 ☰, 한 단 */
 @media (max-width: 1079px) {
@@ -278,6 +285,7 @@ img { display: block; max-width: 100%; height: auto; }
   .first .fb > p { font-size: 15px; }
   .first .cmd { margin-left: -40px; }
   .first .types { margin-left: -40px; }
+  .first .after, .first .check { margin-left: -40px; padding: 16px 18px; }
   .first .type .cp { padding: 20px 22px 22px; }
   .first .type .tt { font-size: 18px; }
   .gs h3.sub { margin-top: 24px; font-size: 19px; }
