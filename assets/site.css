@@ -155,6 +155,8 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* 만드는 법(guide/) · 첫 화면 가이드 카드 */
 .ix-gd { max-width: none; }
+/* 만드는 법은 설명 글이 많아 회색을 밝게(카드 위 대비 7.6 · 5.2, 예시 페이지 값은 그대로) */
+.gd { --sub: #AEAEB2; --dim: #8E8E93; }
 .gd main { padding-bottom: 160px; }
 .gd-lead { margin-top: 20px; font-size: 20px; line-height: 1.5; letter-spacing: -0.01em; }
 .gd-sub { margin-top: 6px; font-size: var(--p); line-height: 1.6; color: var(--sub); }
