@@ -250,11 +250,26 @@ img { display: block; max-width: 100%; height: auto; }
 .prep p.w { margin-bottom: 2px; font-size: var(--p); color: var(--tx); }
 .prep p.e { font-size: 14px; color: var(--dim); }
 .sty { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.sty li { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; }
+.sty > li { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; }
 .sty b { font-size: var(--p); line-height: 1.5; color: var(--tx); }
 .sty span { font-size: 15px; line-height: 1.5; color: var(--sub); }
 .first .notes.sm { gap: 4px; }
 .first .notes.sm li { font-size: 15px; color: var(--sub); }
+/* 참고 접기(12/14): [참고]는 접어 두고 눌러서 펼침 */
+.first .fb > .fd .ex { font-size: 14px; color: var(--dim); }
+.ref { background: var(--bg); border-radius: 14px; }
+.ref > summary { display: flex; align-items: center; gap: 10px; padding: 13px 18px; list-style: none; cursor: pointer; font-size: 15px; line-height: 1.5; color: var(--sub); }
+.ref > summary::-webkit-details-marker { display: none; }
+.ref > summary::after { content: ''; flex: none; width: 7px; height: 7px; margin-left: auto; border-right: 1.5px solid var(--dim); border-bottom: 1.5px solid var(--dim); transform: translateY(-2px) rotate(45deg); transition: transform .2s; }
+.ref[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+.ref > summary:hover { color: var(--tx); }
+.ref > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 14px; }
+.ref .rl { flex: none; padding: 1px 8px; border: 1px solid var(--line); border-radius: 6px; font-size: 13px; line-height: 1.5; color: var(--dim); }
+.ref .rb { display: flex; flex-direction: column; gap: 12px; padding: 2px 18px 18px; }
+.ref .rb > p { font-size: 15px; line-height: 1.6; color: var(--sub); }
+.first .ref .notes li { font-size: 15px; color: var(--sub); }
+.ref .sty > li { gap: 8px; }
+.sty b .sg { margin-left: 8px; font-size: 14px; font-weight: 400; color: var(--dim); }
 .shots { display: flex; gap: 12px; align-items: flex-start; max-width: 640px; margin: 4px 0; }
 .shots figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .shots .pc { flex: 1440 1 0; } .shots .mo { flex: 416 1 0; }
@@ -368,7 +383,10 @@ img { display: block; max-width: 100%; height: auto; }
   .gs h3.sub { margin-top: 24px; font-size: 19px; }
   .gs h2 .tag { font-size: 13px; padding: 4px 10px; }
   .gd .gs { margin-top: 72px; }
-  .first .prep, .first .sty { margin-left: -40px; }
+  .first .prep, .first .sty, .first .ref { margin-left: -40px; }
+  .first .ref .sty { margin-left: 0; }
+  .ref > summary { padding: 12px 14px; }
+  .ref .rb { padding: 2px 14px 14px; }
   .prep, .sty { grid-template-columns: 1fr; }
   .smp-hd h2 { font-size: 20px; }
   .smp-hd .tag { font-size: 13px; padding: 4px 10px; }
