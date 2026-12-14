@@ -234,6 +234,27 @@ img { display: block; max-width: 100%; height: auto; }
 .smp-c:hover .im img { transform: scale(1.03); }
 .smp-c .t { padding: 0 4px; font-size: 17px; line-height: 1.4; }
 .smp-c .u { padding: 0 4px; font-size: 14px; line-height: 1.5; color: var(--accent); overflow-wrap: anywhere; }
+/* 만드는 법 줄인 판(12/14): 샘플 제목 · Code 강조 · 빈칸 표시 · 준비물 세 칸 · 스타일 두 칸 */
+.gd .smp { margin-top: 48px; }
+.gd .gs { margin-top: 96px; }
+.smp-hd { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 16px; }
+.smp-hd h2 { font-size: 24px; line-height: 1.35; letter-spacing: -0.01em; }
+.smp-hd .tag { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; line-height: 1.4; color: var(--sub); }
+.kw { display: inline-block; padding: 0 9px; border-radius: 8px; background: var(--accent); color: #fff; }
+.cmd .ph { color: var(--accent); }
+.smp-c .im { position: relative; }
+.smp-c .bd { position: absolute; top: 8px; left: 8px; z-index: 1; padding: 3px 10px; border-radius: 999px; background: rgba(0, 0, 0, .62); font-size: 12px; line-height: 1.4; color: #fff; }
+.prep { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.prep > div { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; background: var(--bg); border-radius: 14px; }
+.prep p { font-size: 15px; line-height: 1.5; color: var(--sub); }
+.prep p.w { margin-bottom: 2px; font-size: var(--p); color: var(--tx); }
+.prep p.e { font-size: 14px; color: var(--dim); }
+.sty { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.sty li { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; }
+.sty b { font-size: var(--p); line-height: 1.5; color: var(--tx); }
+.sty span { font-size: 15px; line-height: 1.5; color: var(--sub); }
+.first .notes.sm { gap: 4px; }
+.first .notes.sm li { font-size: 15px; color: var(--sub); }
 .shots { display: flex; gap: 12px; align-items: flex-start; max-width: 640px; margin: 4px 0; }
 .shots figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .shots .pc { flex: 1440 1 0; } .shots .mo { flex: 416 1 0; }
@@ -346,4 +367,14 @@ img { display: block; max-width: 100%; height: auto; }
   .first .type .tt { font-size: 18px; }
   .gs h3.sub { margin-top: 24px; font-size: 19px; }
   .gs h2 .tag { font-size: 13px; padding: 4px 10px; }
+  .gd .gs { margin-top: 72px; }
+  .first .prep, .first .sty { margin-left: -40px; }
+  .prep, .sty { grid-template-columns: 1fr; }
+  .smp-hd h2 { font-size: 20px; }
+  .smp-hd .tag { font-size: 13px; padding: 4px 10px; }
+  .smp-g { gap: 8px; }
+  .smp-c { display: grid; grid-template-columns: 112px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 12px; row-gap: 2px; align-items: center; padding: 10px; }
+  .smp-c .im { grid-row: 1 / 3; margin-bottom: 0; border-radius: 10px; aspect-ratio: 16 / 10; }
+  .smp-c .t { align-self: end; }
+  .smp-c .u { align-self: start; }
 }
