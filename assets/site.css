@@ -318,6 +318,12 @@ img { display: block; max-width: 100%; height: auto; }
 .gd .prep.fill .w { margin-bottom: 4px; }
 .gd .prep.fill .w .ph { font-size: 15px; }
 .gd .prep.fill p.e b { font-weight: 800; color: var(--tx); }
+/* 0단계 폴더(12/14): 폴더 하나 안에 파일 세 가지가 들어간다는 것을 테두리로 묶어 보여 줌 */
+.gd .dir { display: flex; flex-direction: column; gap: 12px; padding: 14px 14px 14px; border: 1px solid rgba(255, 255, 255, .14); border-radius: 18px; }
+.gd .dh { display: flex; align-items: center; gap: 10px; padding: 2px 6px 0; font-size: 16px; font-weight: 800; color: var(--tx); }
+.gd .dh svg { flex: none; width: 22px; height: 22px; fill: none; stroke: var(--dim); stroke-width: 1.6; stroke-linejoin: round; }
+.gd .dh .dp { font-weight: 700; color: var(--dim); }
+.gd .dh .ph { font-size: 15px; font-weight: 700; }
 .shots { display: flex; gap: 12px; align-items: flex-start; max-width: 640px; margin: 4px 0; }
 .shots figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .shots .pc { flex: 1440 1 0; } .shots .mo { flex: 416 1 0; }
@@ -348,7 +354,10 @@ img { display: block; max-width: 100%; height: auto; }
   .steps { grid-template-columns: 1fr 1fr; }
   .rp-flow { grid-template-columns: 1fr 1fr; }
   .rp-flow li:nth-child(3)::before { content: none; }
-  .gd .prep.fill { grid-template-columns: 1fr; }
+  .gd .prep.fill, .gd .dir .prep { grid-template-columns: 1fr; }
+  .gd .prep.fill > div, .gd .dir .prep > div { display: grid; grid-template-columns: 128px minmax(0, 1fr); column-gap: 16px; row-gap: 4px; align-content: start; }
+  .gd .prep.fill > div > p:not(.w), .gd .dir .prep > div > p:not(.w) { grid-column: 2; }
+  .gd .prep.fill > div > .w, .gd .dir .prep > div > .w { grid-row: 1 / span 2; margin: 0; }
 }
 
 /* 휴대폰 ≤ 767 (가로로 눕힌 휴대폰도) */
@@ -438,6 +447,10 @@ img { display: block; max-width: 100%; height: auto; }
   .gd .first > li { padding: 20px 18px 22px; column-gap: 12px; }
   .gd .first .fb { gap: 12px; padding-top: 2px; }
   .gd .first .fb > .fd, .gd .first .fb > .chips { margin-left: -40px; }
+  .gd .first .dir { margin-left: -40px; padding: 10px; border-radius: 16px; }
+  .gd .first .dir .prep { margin-left: 0; }
+  .gd .prep.fill > div, .gd .dir .prep > div { display: flex; }
+  .gd .dh { font-size: 15px; padding: 4px 6px 0; }
   .gd .first .ex { font-size: 14px; }
   .gd .ref .rb { padding: 2px 14px 16px; }
   .gd .ref > summary { padding: 12px 14px; }
