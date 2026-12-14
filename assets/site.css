@@ -312,6 +312,12 @@ img { display: block; max-width: 100%; height: auto; }
 .gd .sty > li > b { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
 .gd .sty b .sg { margin-left: 0; white-space: nowrap; }
 .gd .first .fb > .chips { margin-top: -2px; }
+/* 빈칸(12/14): 요청 문장의 빈칸을 파란 이름표로, 아래 칸 머리에 같은 이름표 */
+.gd .ph { display: inline-block; padding: 0 8px; margin: 0 1px; border-radius: 6px; background: rgba(61, 139, 255, .16); color: #8DB8FF; line-height: 1.45; white-space: nowrap; }
+.gd .ph i { font-size: 0; }
+.gd .prep.fill .w { margin-bottom: 4px; }
+.gd .prep.fill .w .ph { font-size: 15px; }
+.gd .prep.fill p.e b { font-weight: 800; color: var(--tx); }
 .shots { display: flex; gap: 12px; align-items: flex-start; max-width: 640px; margin: 4px 0; }
 .shots figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .shots .pc { flex: 1440 1 0; } .shots .mo { flex: 416 1 0; }
@@ -342,6 +348,7 @@ img { display: block; max-width: 100%; height: auto; }
   .steps { grid-template-columns: 1fr 1fr; }
   .rp-flow { grid-template-columns: 1fr 1fr; }
   .rp-flow li:nth-child(3)::before { content: none; }
+  .gd .prep.fill { grid-template-columns: 1fr; }
 }
 
 /* 휴대폰 ≤ 767 (가로로 눕힌 휴대폰도) */
