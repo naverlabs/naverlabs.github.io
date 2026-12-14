@@ -156,7 +156,7 @@ img { display: block; max-width: 100%; height: auto; }
 /* 만드는 법(guide/) · 첫 화면 가이드 카드 */
 .ix-gd { max-width: none; }
 /* 만드는 법은 설명 글이 많아 회색을 밝게(카드 위 대비 7.6 · 5.2, 예시 페이지 값은 그대로) */
-.gd { --sub: #AEAEB2; --dim: #8E8E93; }
+.gd { --sub: #D1D1D6; --dim: #AEAEB2; }
 .gd main { padding-bottom: 160px; }
 .gd-lead { margin-top: 20px; font-size: 20px; line-height: 1.5; letter-spacing: -0.01em; }
 .gd-sub { margin-top: 6px; font-size: var(--p); line-height: 1.6; color: var(--sub); }
@@ -270,6 +270,27 @@ img { display: block; max-width: 100%; height: auto; }
 .first .ref .notes li { font-size: 15px; color: var(--sub); }
 .ref .sty > li { gap: 8px; }
 .sty b .sg { margin-left: 8px; font-size: 14px; font-weight: 400; color: var(--dim); }
+/* 설명 글 가독성(12/14): 단계 제목 18px 굵게, 설명 16px 밝은 회색, 보조 글 14~15px */
+.gd .first .fb > p:not(.fd) { font-size: 18px; font-weight: 800; line-height: 1.5; }
+.gd .first .fb > .fd { font-size: 16px; line-height: 1.7; }
+.gd .first .fb > .fd .ex { font-size: 15px; }
+.gd .first .notes li { font-size: 16px; line-height: 1.7; }
+.gd .prep p { font-size: 16px; }
+.gd .prep p.w { font-size: 17px; font-weight: 800; }
+.gd .prep p.e { font-size: 15px; }
+.gd .ref > summary { font-size: 16px; }
+.gd .ref .rl { font-size: 14px; }
+.gd .ref .rb > p { font-size: 16px; line-height: 1.7; }
+.gd .sty b { font-size: 17px; font-weight: 800; }
+.gd .sty span { font-size: 16px; line-height: 1.6; }
+.gd .sty b .sg { font-size: 15px; font-weight: 700; }
+.gd .chip { font-size: 16px; }
+.gd .check .lb { font-size: 15px; }
+.gd .check li { font-size: 16px; }
+.gd .shots figcaption { font-size: 14px; }
+.gd .rp-flow .ad { font-size: 14px; }
+.gd .rp-flow .tr { font-size: 15px; }
+.gd .smp-c .u { font-size: 15px; }
 .shots { display: flex; gap: 12px; align-items: flex-start; max-width: 640px; margin: 4px 0; }
 .shots figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .shots .pc { flex: 1440 1 0; } .shots .mo { flex: 416 1 0; }
@@ -385,6 +406,8 @@ img { display: block; max-width: 100%; height: auto; }
   .gd .gs { margin-top: 72px; }
   .first .prep, .first .sty, .first .ref { margin-left: -40px; }
   .first .ref .sty { margin-left: 0; }
+  .gd .first .fb > p:not(.fd) { font-size: 17px; }
+  .gd .first .fb > .fd, .gd .first .notes li, .gd .prep p, .gd .ref .rb > p, .gd .sty span, .gd .check li { font-size: 15.5px; }
   .ref > summary { padding: 12px 14px; }
   .ref .rb { padding: 2px 14px 14px; }
   .prep, .sty { grid-template-columns: 1fr; }
