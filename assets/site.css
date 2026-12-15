@@ -497,21 +497,30 @@ img { display: block; max-width: 100%; height: auto; }
   .smp-c .u { align-self: start; }
 }
 
-/* 첫 화면 GUIDE(12/14 정훈): 넓게(--cw 1240), 왼쪽에 초기 세팅 단계를 그대로 펼치고 오른쪽에 페이지 제작하기 · 페이지 배포하기 카드(제목만, 내리면 따라옴) */
-@media (min-width: 1080px) { .index { --cw: 1240px; } }
-.hub { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 24px; align-items: start; margin-top: 20px; }
-.hub-set { scroll-margin-top: calc(var(--hdr) + 32px); }
-.hub-set .top { display: flex; align-items: center; gap: 12px; min-height: 30px; }
-.hub-set .no, .hb .no { font-size: 16px; line-height: 1.4; color: var(--accent); }
-.hub-set .tag { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; line-height: 1.4; color: var(--sub); }
-.hub-set .tt { margin-top: 12px; font-size: 40px; line-height: 1.3; letter-spacing: -0.025em; }
-.hub-set .first { margin-top: 28px; }
-.hub-go { position: sticky; top: calc(var(--hdr) + 24px); display: flex; flex-direction: column; gap: 16px; }
-.hb { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 196px; padding: 28px 32px 30px; background: var(--card); border-radius: var(--r); transition: background .2s; }
+/* 첫 화면 GUIDE(12/15 정훈 "너무 커졌어 · 초기 세팅도 한 박스로 · 전체 복사 먼저"): 폭은 다른 구간과 같게, 왼쪽 초기 세팅 한 박스(머리 + 전체 복사, 아래 단계 2×2), 오른쪽 카드 두 장(제목만)은 박스 높이에 맞춤 */
+.hub { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 16px; margin-top: 20px; }
+.hub-set { scroll-margin-top: calc(var(--hdr) + 32px); padding: 36px 40px 40px; background: var(--card); border-radius: var(--r); }
+.hs-hd { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.hub-set .top { display: flex; align-items: center; gap: 10px; }
+.hub-set .no, .hb .no { font-size: 15px; line-height: 1.4; color: var(--accent); }
+.hub-set .tag { padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; line-height: 1.4; color: var(--sub); }
+.hub-set .tt { margin-top: 10px; font-size: 28px; line-height: 1.3; letter-spacing: -0.02em; }
+.cpa { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px 12px 18px; border: 0; border-radius: 999px; background: var(--accent); color: #fff; font: inherit; font-size: 16px; font-weight: 800; line-height: 1.4; cursor: pointer; transition: background .2s, color .2s; }
+.cpa:hover { background: #5A9DFF; }
+.cpa:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.cpa.ok { background: #30D158; color: #000; }
+.cpa .ic { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.hs-ld { margin-top: 20px; font-size: 16px; line-height: 1.7; letter-spacing: -0.01em; color: var(--sub); text-wrap: pretty; }
+.hs-ld strong { font-weight: 800; color: var(--tx); }
+.hub-set .hs-st { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 36px; margin-top: 28px; padding-top: 32px; border-top: 1px solid var(--line); }
+.gd .hs-st > li { padding: 0; background: none; border-radius: 0; column-gap: 14px; }
+.hub-set .hs-ref { margin-top: 32px; }
+.hub-go { display: flex; flex-direction: column; gap: 16px; }
+.hb { position: relative; flex: 1 1 0; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; min-height: 160px; padding: 28px 28px 30px; background: var(--card); border-radius: var(--r); transition: background .2s; }
 .hb:hover { background: #262628; }
 .hb:focus-visible, .gd-nx:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.hb .tt { padding-right: 32px; font-size: 30px; line-height: 1.3; letter-spacing: -0.02em; }
-.hb .ar { position: absolute; top: 26px; right: 30px; font-size: 24px; line-height: 1.3; color: var(--dim); transition: transform .2s, color .2s; }
+.hb .tt { padding-right: 28px; font-size: 24px; line-height: 1.3; letter-spacing: -0.015em; }
+.hb .ar { position: absolute; top: 26px; right: 26px; font-size: 22px; line-height: 1.3; color: var(--dim); transition: transform .2s, color .2s; }
 .hb:hover .ar { color: var(--tx); transform: translateX(4px); }
 /* 만드는 법 두 페이지(12/14): 제목 위 번호, 이 페이지 과정 두 칸(정훈: 다른 페이지 단계는 빼기), 맨 아래 다음 단계 */
 .gd h1 .no { display: block; margin-bottom: 12px; font-size: 18px; line-height: 1.4; letter-spacing: 0; color: var(--accent); }
@@ -529,23 +538,27 @@ img { display: block; max-width: 100%; height: auto; }
 .hb.rv, .gd-nx.rv { transition: background .2s, opacity 1.2s cubic-bezier(.4, 0, .2, 1), transform 1.2s cubic-bezier(.4, 0, .2, 1); }
 .hb.rv.now, .gd-nx.rv.now { transition: none; }
 @media (max-width: 1079px) {
-  .hub { grid-template-columns: minmax(0, 1fr); gap: 40px; }
-  .hub-go { position: static; flex-direction: row; gap: 12px; }
-  .hb { flex: 1 1 0; min-height: 160px; padding: 24px 26px 26px; }
-  .hb .ar { top: 22px; right: 24px; }
-  .hb .tt { font-size: 26px; }
-  .hub-set .tt { font-size: 34px; }
+  .hub { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .hub-go { flex-direction: row; gap: 12px; }
+  .hb { min-height: 136px; padding: 24px 24px 26px; }
+  .hb .ar { top: 22px; right: 22px; }
+  .hb .tt { font-size: 22px; }
 }
 @media (max-width: 767px), (pointer: coarse) and (max-height: 500px) and (orientation: landscape) {
-  .hub { gap: 32px; margin-top: 12px; }
-  .hub-set .no, .hb .no { font-size: 15px; }
-  .hub-set .tag { font-size: 13px; padding: 3px 10px; }
-  .hub-set .tt { margin-top: 10px; font-size: 28px; }
-  .hub-set .first { margin-top: 20px; }
+  .hub { gap: 12px; margin-top: 12px; }
+  .hub-set { padding: 24px 20px 26px; border-radius: 20px; }
+  .hs-hd { flex-direction: column; align-items: stretch; gap: 20px; }
+  .hub-set .no, .hb .no { font-size: 14px; }
+  .hub-set .tag { font-size: 12px; }
+  .hub-set .tt { margin-top: 8px; font-size: 24px; }
+  .cpa { padding: 14px 20px; }
+  .hs-ld { margin-top: 16px; font-size: 15.5px; }
+  .hub-set .hs-st { grid-template-columns: 1fr; gap: 24px; margin-top: 22px; padding-top: 24px; }
+  .gd .hs-st > li { column-gap: 12px; }
   .hub-go { flex-direction: column; }
-  .hb { flex: none; min-height: 0; gap: 14px; padding: 20px 22px 22px; border-radius: 16px; }
+  .hb { flex: none; min-height: 0; gap: 12px; padding: 20px 22px 22px; border-radius: 16px; }
   .hb .ar { top: 18px; right: 20px; font-size: 20px; }
-  .hb .tt { font-size: 22px; }
+  .hb .tt { font-size: 20px; }
   .rp-flow.two { grid-template-columns: 1fr; }
   .gd h1 .no { margin-bottom: 8px; font-size: 15px; }
   .gd main > .rp-flow, .gd main > .first { margin-top: 32px; }
