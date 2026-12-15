@@ -159,7 +159,6 @@ img { display: block; max-width: 100%; height: auto; }
 .gd { --sub: #D1D1D6; --dim: #AEAEB2; }
 .gd main { padding-bottom: 160px; }
 .gd-lead { margin-top: 20px; font-size: 20px; line-height: 1.5; letter-spacing: -0.01em; }
-.gd-sub { margin-top: 6px; font-size: var(--p); line-height: 1.6; color: var(--sub); }
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 48px; }
 .step { display: flex; flex-direction: column; gap: 6px; padding: 24px; background: var(--card); border-radius: 20px; transition: background .2s; }
 .step:hover { background: #262628; }
